@@ -1,17 +1,30 @@
-body {
-  background: rgba(210, 231, 206, 0.72);
-  margin: 60px 60px;
+/* RESET Y BASE */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
+
+body {
+  background-color: rgba(210, 231, 206, 0.72);
+  margin: 60px;
+  line-height: 1.5;
+}
+
+/* TIPOGRAFÍA ORIGINAL (DEL PRIMER ESTILO) */
 p {
   color: black;
   font-family: arial;
+  margin-bottom: 14px;
 }
+
 h1 {
   text-align: center;
   color: #0f870f;
   text-decoration: underline;
   font-family: arial;
   font-weight: bold;
+  margin-bottom: 16px;
 }
 
 h2 {
@@ -20,32 +33,144 @@ h2 {
   font-weight: 300;
   color: darkcyan;
   font-family: arial;
+  margin-bottom: 24px;
 }
 
 h3 {
   color: #3f8a8a;
   font-weight: bold;
   font-family: arial;
-  }
+  margin: 24px 0 10px;
+}
 
 h4 {
   color: #3f8a8a;
   font-weight: bold;
   font-family: arial;
+  margin: 20px 0 8px;
 }
 
 h6 {
   color: black;
   font-weight: bold;
   font-family: serif;
+  margin-bottom: 8px;
 }
 
-img {
+ul,
+ol {
+  font-family: arial;
+  margin: 12px 0 20px 24px;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+hr {
+  margin: 32px 0;
+  border: 0;
+  border-top: 1px solid rgba(0, 0, 0, 0.15);
+}
+
+a {
+  color: #0b5e5e;
+  text-decoration: underline;
+}
+
+/* IMÁGENES DE INDEX.HTML */
+.imagen-guia {
   display: block;
   width: 400px;
+  max-width: 100%;
   height: auto;
-  margin: auto;
+  margin: 20px auto;
   border-radius: 15px;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); 
-  max-width: 100%; 
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* GRILLA, SOMBREADO Y POP-UP (PLANTAS-SOL / PLANTAS-SOMBRA) */
+.products-section {
+  padding: 20px 0 60px;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+}
+
+.section-heading h2 {
+  margin-bottom: 0;
+  text-align: left;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px 24px;
+}
+
+.product {
+  background-color: rgba(255, 255, 255, 0.65);
+  border-radius: 12px;
+  padding: 14px;
+}
+
+.product img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.product:hover img {
+  transform: scale(1.05);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.28);
+}
+
+.product .badge {
+  display: inline-block;
+  font-family: arial;
+  font-size: 11px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #555;
+  margin-top: 14px;
+}
+
+.product h3 {
+  font-size: 18px;
+  margin: 6px 0 8px;
+}
+
+.product .description {
+  font-size: 14px;
+  margin-bottom: 0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  body {
+    margin: 32px;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  body {
+    margin: 20px;
+  }
+
+  .product-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
 }
