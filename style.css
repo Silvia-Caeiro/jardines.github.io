@@ -5,6 +5,18 @@
   box-sizing: border-box;
 }
 
+.hero {
+  position: relative;
+  height: 540px;
+  width: 100%;
+  background-image: url('hero.jpg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  padding-left: 8%;
+}
+
 body {
   background-color: rgba(210, 231, 206, 0.72);
   margin: 60px;
