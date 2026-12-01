@@ -28,21 +28,23 @@
 }
 
 .hero-content h1 {
-  text-align: left;
+  text-align: center;
   text-decoration: none;
   font-family: arial;
   font-size: 34px;
   line-height: 1.2;
-  color: #0f870f;
+  color: #ffffff;
+  text-shadow: 2px 2px 4px gray;
   margin: 0 0 12px 0;
 }
 
 .hero-content p {
-  text-align: left;
+  text-align: center;
   font-family: arial;
   font-size: 16px;
   line-height: 1.5;
-  color: #222;
+  color: #ffffff;
+  text-shadow: 2px 2px 4px gray;
   margin: 0;
 }
 
@@ -61,8 +63,8 @@ p {
 
 h1 {
   text-align: center;
-  color: #0f870f;
-  text-decoration: underline;
+  color: #ffffff;
+  text-decoration: none;
   font-family: arial;
   font-weight: bold;
   margin-bottom: 16px;
